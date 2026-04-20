@@ -31,6 +31,7 @@ cc_defaults {
     name: "libdav1d_defaults",
     host_supported: true,
     vendor_available: true,
+    product_available: true,
 
     export_include_dirs: [
         "include",
@@ -135,6 +136,7 @@ cc_library_static {
         "libdav1d_defaults",
     ],
     vendor_available: true,
+    product_available: true,
     visibility: ["//visibility:private"],
 
     cflags: [
@@ -162,6 +164,7 @@ cc_library_static {
         "libdav1d_defaults",
     ],
     vendor_available: true,
+    product_available: true,
     visibility: ["//visibility:private"],
 
     cflags: [
@@ -184,6 +187,8 @@ cc_library_static {
     defaults: [
         "libdav1d_defaults",
     ],
+    vendor_available: true,
+    product_available: true,
     cflags: [
         "-DBITDEPTH=8",
     ],
@@ -221,6 +226,8 @@ cc_library_static {
     defaults: [
         "libdav1d_defaults",
     ],
+    vendor_available: true,
+    product_available: true,
     cflags: [
         "-DBITDEPTH=16",
     ],
@@ -258,6 +265,8 @@ cc_library_static {
     defaults: [
         "libdav1d_defaults",
     ],
+    vendor_available: true,
+    product_available: true,
 
     srcs: [
         "src/cdf.c",
